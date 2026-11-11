@@ -84,6 +84,10 @@ class Bootstrapper
     }
 
     /**
+     * @see \Illuminate\Console\Events\CommandFinished
+     * @see \Illuminate\Foundation\Events\Terminating
+     * @see \Illuminate\Foundation\Http\Events\RequestHandled
+     *
      * @throws \Illuminate\Contracts\Container\BindingResolutionException
      */
     private function registerOutputter(): void
